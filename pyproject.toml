@@ -56,15 +56,3 @@ include = ["moge*"]
 
 [tool.uv]
 environments = ["sys_platform == 'linux'", "sys_platform == 'win32'"]
-
-[[tool.uv.index]]
-name = "pytorch-cu130"
-url = "https://download.pytorch.org/whl/cu130"
-explicit = true
-
-# To target a different CUDA version, either change the index URL above, 
-# or reinstall into the synced environment with
-# `uv pip install --torch-backend=cu128 torch torchvision --reinstall`.
-[tool.uv.sources]
-torch = [{ index = "pytorch-cu130" }]
-torchvision = [{ index = "pytorch-cu130" }]
